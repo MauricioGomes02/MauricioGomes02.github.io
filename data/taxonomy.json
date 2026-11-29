@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "software-architecture": "Arquitetura e design",
+    "distributed-systems": "Sistemas distribuídos e mensageria",
+    "database-engineering": "Bancos de dados",
+    "reliability": "Confiabilidade e resiliência",
+    "observability": "Observabilidade",
+    "concurrency-performance": "Concorrência e performance",
+    "cloud-infrastructure": "Cloud e infraestrutura",
+    "security-identity": "Segurança e identidade",
+    "integration-engineering": "Engenharia de integração",
+    "applied-math": "Matemática aplicada e otimização",
+    "computer-science": "Fundamentos de computação"
+  },
+  "types": {
+    "engineering-lab": "Laboratório",
+    "case-study": "Estudo de caso",
+    "independent-project": "Projeto independente",
+    "knowledge-base": "Base de conhecimento",
+    "academic-project": "Projeto acadêmico"
+  },
+  "statuses": {
+    "planned": "Planejado",
+    "in-progress": "Em andamento",
+    "completed": "Concluído",
+    "archived": "Arquivado",
+    "review-pending": "Revisão pendente"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "servir": {
+    "title": "Servir",
+    "type": "independent-project",
+    "summary": "Organiza membros, ministérios e disponibilidade para escalas. Explora modelagem de domínio, persistência transacional e publicação assíncrona de eventos.",
+    "categories": [
+      "software-architecture",
+      "distributed-systems",
+      "database-engineering",
+      "observability",
+      "cloud-infrastructure"
+    ],
+    "concepts": [
+      "domain-driven-design",
+      "hexagonal-architecture",
+      "transactional-outbox",
+      "distributed-tracing"
+    ],
+    "technologies": [
+      "node-js",
+      "postgresql",
+      "kafka",
+      "opentelemetry",
+      "terraform",
+      "vue"
+    ],
+    "status": "in-progress",
+    "featured": true
+  },
+  "cinema.api_gomes": {
+    "title": "Cinema API",
+    "type": "independent-project",
+    "summary": "Explora a integração entre serviços de filmes, usuários e aluguel em .NET. O README descreve o fluxo de sincronização de usuários com o serviço de aluguel.",
+    "categories": [
+      "software-architecture",
+      "integration-engineering"
+    ],
+    "concepts": [
+      "hexagonal-architecture",
+      "background-processing",
+      "external-apis"
+    ],
+    "technologies": [
+      "dotnet",
+      "docker-compose"
+    ],
+    "status": "review-pending",
+    "featured": true
+  },
+  "polling-lab": {
+    "title": "Polling Lab",
+    "type": "engineering-lab",
+    "summary": "Consulta uma fonte de temperatura periodicamente e persiste cada leitura. Os testes exercitam a ordem entre consulta, gravação e agendamento.",
+    "categories": [
+      "integration-engineering"
+    ],
+    "concepts": [
+      "polling",
+      "dependency-injection",
+      "scheduling"
+    ],
+    "technologies": [
+      "node-js"
+    ],
+    "status": "in-progress",
+    "featured": true
+  },
+  "church-for-all": {
+    "title": "Church for All",
+    "type": "independent-project",
+    "summary": "Projeto pessoal em Go para cadastrar e consultar igrejas. A API exercita a modelagem de objetos de valor e a persistência em MySQL.",
+    "categories": [
+      "software-architecture",
+      "database-engineering"
+    ],
+    "concepts": [
+      "value-objects",
+      "use-cases",
+      "persistence"
+    ],
+    "technologies": [
+      "mysql",
+      "docker-compose"
+    ],
+    "status": "review-pending",
+    "featured": false
+  },
+  "go_event_driven": {
+    "title": "Go Event Driven",
+    "type": "engineering-lab",
+    "summary": "Estudo pessoal em Go com API de produtos e worker de publicação de eventos. O repositório inclui configuração de infraestrutura local e instrumentação.",
+    "categories": [
+      "distributed-systems",
+      "observability"
+    ],
+    "concepts": [
+      "event-driven-architecture",
+      "asynchronous-processing"
+    ],
+    "technologies": [
+      "docker-compose",
+      "opentelemetry"
+    ],
+    "status": "review-pending",
+    "featured": false
+  },
+  "math": {
+    "title": "Applied Math",
+    "type": "knowledge-base",
+    "summary": "Organiza notas e exercícios de álgebra e economia aplicada, incluindo sistemas de equações, frações parciais e ponto de equilíbrio.",
+    "categories": [
+      "applied-math"
+    ],
+    "concepts": [
+      "linear-systems",
+      "algebra",
+      "break-even"
+    ],
+    "technologies": [],
+    "status": "in-progress",
+    "featured": false
+  },
+  "design-patterns-typescript": {
+    "title": "Design Patterns em TypeScript",
+    "type": "knowledge-base",
+    "summary": "Reúne pequenos exemplos de padrões de projeto em TypeScript para consulta e estudo.",
+    "categories": [
+      "software-architecture"
+    ],
+    "concepts": [
+      "design-patterns"
+    ],
+    "technologies": [],
+    "status": "review-pending",
+    "featured": false
+  },
+  "tcc-2": {
+    "title": "TCC 2",
+    "type": "academic-project",
+    "summary": "Implementação acadêmica em C# desenvolvida como trabalho de conclusão de curso.",
+    "categories": [
+      "computer-science"
+    ],
+    "concepts": [],
+    "technologies": [],
+    "status": "review-pending",
+    "featured": false
+  },
+  "transpiler": {
+    "title": "Transpiler",
+    "type": "academic-project",
+    "summary": "Implementação de um transpilador em Python para o projeto final da disciplina de compiladores.",
+    "categories": [
+      "computer-science"
+    ],
+    "concepts": [
+      "compilers",
+      "transpilation"
+    ],
+    "technologies": [],
+    "status": "review-pending",
+    "featured": false
+  }
+}

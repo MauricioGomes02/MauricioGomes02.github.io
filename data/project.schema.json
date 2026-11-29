@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "summary", "type", "categories", "concepts", "technologies", "status", "featured"],
+  "properties": {
+    "title": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "\\S" },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 280, "pattern": "\\S" },
+    "type": { "type": "string" },
+    "categories": { "type": "array", "allOf": [{ "$ref": "#/definitions/slugs" }], "minItems": 1 },
+    "concepts": { "$ref": "#/definitions/slugs" },
+    "technologies": { "$ref": "#/definitions/slugs" },
+    "languages": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 35, "pattern": "\\S" }
+    },
+    "status": { "type": "string" },
+    "featured": { "type": "boolean" }
+  },
+  "definitions": {
+    "slugs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+    }
+  }
+}

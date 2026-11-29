@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Portfólio de Maurício Andrade Gomes, Senior Backend Software Engineer. Explore projetos, laboratórios e estudos por problema de engenharia.">
+  <title>Maurício Andrade Gomes | Portfólio de engenharia</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogo">Ir para o catálogo</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" aria-label="Portfólio de Maurício Andrade Gomes"><span aria-hidden="true">MG</span> Maurício Gomes</a>
+      <nav aria-label="Links profissionais">
+        <a href="#catalogo">Catálogo</a>
+        <a href="https://github.com/MauricioGomes02">GitHub</a>
+        <a href="https://www.linkedin.com/in/mauricioandradegomes/">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="name">
+      <div class="wrap intro-inner">
+        <div>
+          <p class="role">Senior Backend Software Engineer</p>
+          <h1 id="name">Maurício<br>Andrade Gomes</h1>
+          <p class="intro-copy">Mais de seis anos construindo sistemas de backend nos setores financeiro, de mobilidade e de logística.</p>
+        </div>
+        <dl class="profile">
+          <div><dt>Stacks profissionais</dt><dd>C# / .NET <span aria-hidden="true">·</span> TypeScript / Node.js</dd></div>
+          <div><dt>Áreas de atuação</dt><dd>Arquitetura, sistemas distribuídos, persistência e observabilidade</dd></div>
+          <div><dt>Estudos pessoais</dt><dd>Go, algoritmos e matemática aplicada</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap catalog" id="catalogo" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <h2 id="catalog-title">Catálogo de engenharia</h2>
+        <p>Explore projetos, experimentos e notas pelo problema que você quer investigar.</p>
+      </div>
+
+      <noscript><p>Para usar os filtros, habilite JavaScript ou consulte o <a href="https://github.com/MauricioGomes02/MauricioGomes02/blob/main/portfolio.md">índice no GitHub</a>.</p></noscript>
+      <div class="catalog-layout">
+        <div class="search-field" hidden>
+          <label class="search-label" for="search">Buscar projetos</label>
+          <input class="search" type="search" id="search" name="q" form="filters" placeholder="Ex.: outbox, polling, C#">
+        </div>
+        <form class="filters" id="filters" aria-label="Filtros do catálogo" hidden>
+          <div class="filter-heading"><h3>Filtros</h3><button type="reset">Limpar</button></div>
+          <div class="filter-fields">
+            <label for="category">Área</label>
+            <select id="category" name="category"><option value="">Todas as áreas</option></select>
+            <label for="language">Linguagem</label>
+            <select id="language" name="language"><option value="">Todas as linguagens</option></select>
+            <label for="technology">Tecnologia</label>
+            <select id="technology" name="technology"><option value="">Todas as tecnologias</option></select>
+            <label for="concept">Conceito</label>
+            <select id="concept" name="concept"><option value="">Todos os conceitos</option></select>
+            <label for="type">Tipo</label>
+            <select id="type" name="type"><option value="">Todos os tipos</option></select>
+            <label for="status">Maturidade</label>
+            <select id="status" name="status"><option value="">Todos os estágios</option></select>
+          </div>
+        </form>
+
+        <div class="results">
+          <p id="result-status" class="result-status" role="status"></p>
+          <div id="cards" class="cards"></div>
+          <p id="catalog-error" hidden>O catálogo está temporariamente indisponível. Consulte o <a href="https://github.com/MauricioGomes02/MauricioGomes02/blob/main/portfolio.md">índice no GitHub</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Maurício Andrade Gomes</span>
+    <a href="https://github.com/MauricioGomes02/MauricioGomes02">Perfil no GitHub</a>
+  </footer>
+
+  <template id="project-card">
+    <article class="card">
+      <div class="card-meta"><span class="project-type"></span><span class="project-status"></span></div>
+      <h3></h3>
+      <p class="summary"></p>
+      <p class="areas"></p>
+      <ul class="tags" aria-label="Linguagens e tecnologias"></ul>
+      <div class="card-links"><a class="project-readme">README</a><a class="project-code">Código-fonte</a></div>
+    </article>
+  </template>
+</body>
+</html>
